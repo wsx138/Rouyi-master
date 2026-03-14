@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 本地/敏感
+*.local
+.env.local
+
+# 扫描报告（若不想提交到仓库可保留）
+# *.json
